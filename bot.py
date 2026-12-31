@@ -1,0 +1,6 @@
+print("👑 ALIBO EVERYTHING HUB AI BOT")
+print("Afaan Oromoo: Baga nagaan dhuftan!")
+print("English: Welcome to ALIBO AI BOT!")
+print("አማርኛ: እንኳን ደህና መጡ!")
+print("All School Subjects")
+print("Mathematics, Biology, Chemistry, Physics, History, Geography, ICT and more.")
